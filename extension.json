@@ -34,7 +34,14 @@
 		}
 	},
 	"JobClasses": {
-		"globalUsageCachePurge": "MediaWiki\\Extension\\GlobalUsage\\GlobalUsageCachePurgeJob"
+		"globalUsageCachePurge": {
+			"class": "MediaWiki\\Extension\\GlobalUsage\\GlobalUsageCachePurgeJob",
+			"services": [
+				"BacklinkCacheFactory",
+				"JobQueueGroupFactory",
+				"ConnectionProvider"
+			]
+		}
 	},
 	"APIPropModules": {
 		"globalusage": {

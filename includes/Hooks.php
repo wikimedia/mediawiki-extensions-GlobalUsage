@@ -126,10 +126,10 @@ class Hooks implements
 		if ( self::fileUpdatesCreatePurgeJobs() ) {
 			$jobs = [];
 			if ( $ot->inNamespace( NS_FILE ) ) {
-				$jobs[] = new GlobalUsageCachePurgeJob( $ot, [] );
+				$jobs[] = GlobalUsageCachePurgeJob::newFromPage( $ot );
 			}
 			if ( $nt->inNamespace( NS_FILE ) ) {
-				$jobs[] = new GlobalUsageCachePurgeJob( $nt, [] );
+				$jobs[] = GlobalUsageCachePurgeJob::newFromPage( $nt );
 			}
 			// Push the jobs after DB commit but cancel on rollback
 			$this->connectionProvider->getPrimaryDatabase()
@@ -179,7 +179,7 @@ class Hooks implements
 			}
 
 			if ( self::fileUpdatesCreatePurgeJobs() ) {
-				$job = new GlobalUsageCachePurgeJob( $file->getTitle(), [] );
+				$job = GlobalUsageCachePurgeJob::newFromPage( $file->getTitle() );
 				$this->jobQueueGroup->push( $job );
 			}
 		}
@@ -199,7 +199,7 @@ class Hooks implements
 		$gu->deleteLinksToFile( $title );
 
 		if ( self::fileUpdatesCreatePurgeJobs() ) {
-			$job = new GlobalUsageCachePurgeJob( $title, [] );
+			$job = GlobalUsageCachePurgeJob::newFromPage( $title );
 			$this->jobQueueGroup->push( $job );
 		}
 	}
@@ -215,7 +215,7 @@ class Hooks implements
 		$gu->deleteLinksToFile( $upload->getTitle() );
 
 		if ( self::fileUpdatesCreatePurgeJobs() ) {
-			$job = new GlobalUsageCachePurgeJob( $upload->getTitle(), [] );
+			$job = GlobalUsageCachePurgeJob::newFromPage( $upload->getTitle() );
 			$this->jobQueueGroup->push( $job );
 		}
 	}
