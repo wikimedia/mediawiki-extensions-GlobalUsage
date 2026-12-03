@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Chocoj"
+			"Chocoj",
+			"Tino Matzar"
 		]
 	},
 	"globalusage": "Ronojel rukusaxik ri yakb'äl",
-	"globalusage-on-wiki": "Rukusaxik pa $2"
+	"globalusage-on-wiki": "Rukusaxik pa $2",
+	"globalusage-of-file": "Ri wikis re' ni ki kosaj ri Wujik'olib'äl re'"
 }

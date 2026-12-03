@@ -8,6 +8,7 @@
 	},
 	"globalusage": "Implij hollek ar restr",
 	"globalusage-for": "Implij hollek evit \"$1\"",
+	"globalusage-filename": "Anv ar restr :",
 	"globalusage-desc": "[[Special:GlobalUsage|Pajenn dibar]] da welet implij hollek ur skeudenn",
 	"globalusage-ok": "Klask",
 	"globalusage-text": "Klask implij hollek ar restr",
@@ -16,6 +17,12 @@
 	"globalusage-of-file": "Ar wikioù amañ da-heul a ra gant ar restr-mañ :",
 	"globalusage-more": "Gwelet [[{{#Special:GlobalUsage}}/$1|muioc'h eus implij hollek]] ar restr-mañ.",
 	"globalusage-filterlocal": "Arabat diskouez an implij lec'hel",
+	"mostgloballylinkedfiles": "Restroù liammet ouzh an niver brasañ a wikioù",
+	"mostgloballylinkedfiles-summary": "Roll ar restroù a zo bet enframmet an aliesañ en holl wikioù. Evit ar roll kevatal na gemer e kont nemet an implij e {{SITENAME}}, gwelit [[{{#special:MostLinkedFiles}}]].",
+	"globallywantedfiles": "Restroù goulennet en holl wikioù",
+	"globallywantedfiles-summary": "Roll ar restroù a zo bet enframmet an aliesañ en holl wikioù petra bennak ma n'eus ket eus ar restroù-mañ. Evit ar roll kevatal na gemer e kont nemet an implij e {{SITENAME}}, gwelit [[{{#special:WantedFiles}}]]. Implijoù ar restroù er wikioù kizidik a-fet ment al lizherenn gentañ a c'hall bezañ lakaet e gaou da restroù goulennet.",
+	"globallywantedfiles-foreign-repo": "<strong>Diwallit :</strong> Un davelec'h estren a vez implijet gant ar wiki-mañ evit ar restroù. Evel liammoù glas barrennet e vo diskwelet er roll-mañ ar restroù a zeu eus un davelec'h estren, zoken mard eus anezho.",
+	"globalusage-header": "Ar bajenn-mañ a ziskouez pelec'h ez eo implijet ur restr e wikioù all. An titour-mañ a c'hallit kavout ivez e traoñ pajenn deskrivañ ar restr.",
 	"globallyunusedfiles": "Restroù implijet ral boaz",
 	"globallyunusedfiles-error-nonsharedrepo": "Ar wiki-se n'eo war ar milec'h rannañ"
 }
