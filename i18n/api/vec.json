@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-query+globalusage-summary": "Restituise l'uxo globałe de na detarminada imàjine.",
+	"apihelp-query+globalusage-param-prop": "Cuałe proprietà restituir:",
+	"apihelp-query+globalusage-paramvalue-prop-url": "Xonta l'URL.",
+	"apihelp-query+globalusage-paramvalue-prop-pageid": "Xonta l'ID de ła pàjina.",
+	"apihelp-query+globalusage-paramvalue-prop-namespace": "Xonta l'ID del spàsio dei nomi.",
+	"apihelp-query+globalusage-param-limit": "Cuanti łigamenti restituir.",
+	"apihelp-query+globalusage-param-filterlocal": "Filtra l'uxo łocałe del file.",
+	"apihelp-query+globalusage-param-namespace": "Łimita i risultati a sti spasi dei nomi.",
+	"apihelp-query+globalusage-param-site": "Łimita i risultati a sti siti.",
+	"apihelp-query+globalusage-example-1": "Otien l'uxo de [[:File:Example.jpg]]"
+}
