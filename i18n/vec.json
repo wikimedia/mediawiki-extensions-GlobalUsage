@@ -3,11 +3,13 @@
 		"authors": [
 			"Candalua",
 			"Conky77",
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
 	"globalusage": "Doparasion globałe del file",
 	"globalusage-for": "Utilizo globale de \"$1\"",
+	"globalusage-filename": "Nome del file:",
 	"globalusage-desc": "[[Special:GlobalUsage|Pagina special]] par védar l'utilizo globale dei file",
 	"globalusage-ok": "Serca",
 	"globalusage-text": "Serca utilizo globale file",
@@ -15,5 +17,11 @@
 	"globalusage-on-wiki": "Uxo de $2 inte le pàjine",
 	"globalusage-of-file": "St'altre wiki cua le dopara sto file:",
 	"globalusage-more": "Varda ła [[{{#Special:GlobalUsage}}/$1|doparasion globałe]] de sto file.",
-	"globalusage-filterlocal": "No stà mostrar l'utilizo local"
+	"globalusage-filterlocal": "No stà mostrar l'utilizo local",
+	"mostgloballylinkedfiles": "File pì łigà globalmente",
+	"mostgloballylinkedfiles-summary": "Lista dei file inserii el pì gran nùmaro de volte in tute łe wiki. Par ła lista ecuivałente che tien conto soło de l'uxo su {{SITENAME}}, varda [[{{#special:MostLinkedFiles}}]].",
+	"globallywantedfiles": "File mancanti globalmente",
+	"globallywantedfiles-summary": "Lista dei file inserii el pì gran nùmaro de volte in tute łe wiki, anca se no i esiste. Par ła lista ecuivałente che tien conto soło de l'uxo su {{SITENAME}}, varda [[{{#special:WantedFiles}}]]. I uxi dei file de wiki che distingue maiùscołe e minùscołe inte ła prima łètera i podarìa èsar segnałà par eror cofà mancanti.",
+	"globallywantedfiles-foreign-repo": "<strong>Atension:</strong> sta wiki ła dopara un archìvio de file esterno. I file de l'archìvio esterno che vien doparà i conparirà inte sta lista cofà łigamenti blè barà, anca se i esiste.",
+	"globalusage-header": "Sta pàjina ła mostra indove che un file vien doparà su altre wiki. Ti pol trovar sta informasion anca in fondo a ła pàjina de descrision del file."
 }
