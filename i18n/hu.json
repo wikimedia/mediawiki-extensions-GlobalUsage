@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Dani",
+			"Dj",
 			"Glanthor Reviol",
 			"Misibacsi",
 			"Tacsipacsi"
@@ -19,5 +20,9 @@
 	"globalusage-more": "A fájl [[{{#Special:GlobalUsage}}/$1|globális használatának]]  megtekintése",
 	"globalusage-filterlocal": "Ne mutassa a helyi használatot",
 	"mostgloballylinkedfiles": "Globálisan legtöbbet hivatkozott fájlok",
-	"globallywantedfiles": "Globálisan keresett fájlok"
+	"mostgloballylinkedfiles-summary": "Az összes wikin legtöbbször beágyazott fájlok listája. A kizárólag a(z) {{SITENAME}} területén történő felhasználásokat figyelembe vevő listát a [[{{#special:MostLinkedFiles}}]] lapon találod.",
+	"globallywantedfiles": "Globálisan keresett fájlok",
+	"globallywantedfiles-summary": "Az összes wikin legtöbbször beágyazott, de nem létező fájlok listája. A kizárólag a(z) {{SITENAME}} területén történő felhasználásokat figyelembe vevő listát a [[{{#special:WantedFiles}}]] lapon találod. Azoknak a wikiknek az esetében, amelyek megkülönböztetik a kis- és nagybetűket a lapcímek első karakterében, egyes fájlhasználatok tévesen hiányzó fájlként jelenhetnek meg.",
+	"globallywantedfiles-foreign-repo": "<strong>Figyelmeztetés:</strong> Ez a wiki külső fájltárolót használ. A külső fájltárolóban található, használatban lévő fájlok áthúzott kék hivatkozásként jelennek meg ezen a listán, annak ellenére, hogy léteznek.",
+	"globalusage-header": "Ez a lap megmutatja, hogy egy fájlt mely más wikiken használják. Ez az információ a fájl leírólapjának alján is megtalálható."
 }
