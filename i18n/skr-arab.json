@@ -1,13 +1,25 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"globalusage": "فائل دا کلجگ ورتاوا",
+	"globalusage-for": "\"$1\" دا عالمی ورتݨ",
 	"globalusage-filename": "فائل دا ناں:",
+	"globalusage-desc": "عالمی فائل ورتݨ ݙیکھݨ کیتے [[Special:GlobalUsage|خاص ورقہ]]",
 	"globalusage-ok": "ڳولو",
+	"globalusage-text": "عالمی فائل ورتݨ ڳولو",
+	"globalusage-no-results": "[[:$1]] ٻئیاں وکیاں تے ورتیا کائنی ویندا۔",
 	"globalusage-on-wiki": "$2 تے ورتݨ",
 	"globalusage-of-file": "ایہ ٻئے وکی ایں فائل کوں ورتیندن:",
-	"globalusage-more": "ایں فائل دا [[{{#Special:GlobalUsage}}/$1|ٻیا جگ ورتݨ]] ݙیکھو."
+	"globalusage-more": "ایں فائل دا [[{{#Special:GlobalUsage}}/$1|ٻیا جگ ورتݨ]] ݙیکھو.",
+	"globalusage-filterlocal": "مقامی ورتݨ نہ ݙکھاؤ",
+	"mostgloballylinkedfiles": "سب توں زیادہ عالمی طور تے جُڑیاں فائلاں",
+	"mostgloballylinkedfiles-summary": "ساریاں وکیاں وچ سب توں زیادہ واری جڑیاں فائلاں دی تندیر۔ برابر تندیر کیتے جیڑھی صرف {{SITENAME}} تے ورتݨ گݨدی ہے، [[{{#special:MostLinkedFiles}}]] ݙیکھو۔",
+	"globallywantedfiles": "عالمی طور تے لوڑیندیاں فائلاں",
+	"globallywantedfiles-summary": "موجود نہ ہووݨ دے باوجود ساریاں وکیاں وچ سب توں زیادہ واری جڑیاں فائلاں دی تندیر۔ برابر تندیر کیتے جیڑھی صرف {{SITENAME}} تے ورتݨ گݨدی ہے، [[{{#special:WantedFiles}}]] ݙیکھو۔ پہلے حرف کیس حساس وکیاں توں فائل ورتݨ غلط طور تے لوڑیندا رپورٹ تھی سڳدا ہے۔",
+	"globallywantedfiles-foreign-repo": "<strong>انتباہ:</strong> ایہ وکی غیر ملکی فائل ذخیرہ ورتیندی ہے۔ غیر ملکی ذخیرے دیاں فائلاں جیڑھیاں ورتݨ وچ ہن ایں تندیر تے کٹیے نیلے جوڑاں وانگوں ݙسسن بھاویں جو ایہ موجود ہن۔",
+	"globalusage-header": "ایہ ورقہ ݙکھیندا ہے جو فائل ٻئیاں وکیاں تے کتھاں ورتی ویندی ہے۔ تساں او معلومات فائل تفصیل ورقے دے ہیٹھ وی لبھ سڳدو۔"
 }
