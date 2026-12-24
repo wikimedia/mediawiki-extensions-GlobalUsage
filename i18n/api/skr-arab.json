@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+globalusage-summary": "کہیں خاص تصویر دا عالمی استعمال واپس کریندے۔",
+	"apihelp-query+globalusage-param-prop": "کیرھیاں خصوصیات واپس کرݨیاں ہن:",
+	"apihelp-query+globalusage-paramvalue-prop-url": "url شامل کریندے۔",
+	"apihelp-query+globalusage-paramvalue-prop-pageid": "صفحہ ID شامل کریندے۔",
+	"apihelp-query+globalusage-paramvalue-prop-namespace": "ناں تھاں ID شامل کریندے۔",
+	"apihelp-query+globalusage-param-limit": "کتنے لنکس واپس کرݨے ہن۔",
+	"apihelp-query+globalusage-param-filterlocal": "فائل دا مقامی استعمال چھانٹو۔",
+	"apihelp-query+globalusage-param-namespace": "نتائج انہاں ناں تھاں تک محدود کرو۔",
+	"apihelp-query+globalusage-param-site": "نتائج انہاں سائٹس تک محدود کرو۔",
+	"apihelp-query+globalusage-example-1": "[[:File:Example.jpg]] دا استعمال گھنو"
+}
