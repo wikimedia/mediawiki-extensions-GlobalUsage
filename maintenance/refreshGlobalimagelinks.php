@@ -14,7 +14,7 @@ if ( getenv( 'MW_INSTALL_PATH' ) !== false ) {
 require_once $path . '/maintenance/Maintenance.php';
 // @codeCoverageIgnoreEnd
 
-use MediaWiki\Deferred\LinksUpdate\ImageLinksTable;
+use MediaWiki\DB\VirtualDomains;
 use MediaWiki\Extension\GlobalUsage\GlobalUsage;
 use MediaWiki\MainConfigNames;
 use MediaWiki\Maintenance\Maintenance;
@@ -38,7 +38,7 @@ class RefreshGlobalimagelinks extends Maintenance {
 
 		$connProvider = $this->getServiceContainer()->getConnectionProvider();
 		$dbr = $connProvider->getReplicaDatabase();
-		$imagelinksDbr = $connProvider->getReplicaDatabase( ImageLinksTable::VIRTUAL_DOMAIN );
+		$imagelinksDbr = $connProvider->getReplicaDatabase( VirtualDomains::LINKS );
 		$gdbw = $connProvider->getPrimaryDatabase( 'virtual-globalusage' );
 		$gdbr = $connProvider->getReplicaDatabase( 'virtual-globalusage' );
 		$gu = new GlobalUsage( WikiMap::getCurrentWikiId(), $gdbw, $gdbr );
